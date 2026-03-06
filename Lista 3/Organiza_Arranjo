@@ -1,0 +1,39 @@
+
+
+
+def arranjo(Arranjo: list[int], valor: int) -> list[int]:
+    Arranjo_menor = []
+    Arranjo_maior = []
+    Arranjo_Org = []
+
+    for i in Arranjo:
+        if valor > i:
+            Arranjo_menor.append(i)
+            #print(i)
+        elif valor < i:
+            Arranjo_maior.append(i)
+        elif valor > Arranjo_maior[-1]:
+            Arranjo_maior.extend(valor)
+        elif valor < Arranjo_menor[-1]:
+            Arranjo_menor.extend(valor)
+    
+    Arranjo_Org.extend(Arranjo_menor)
+    Arranjo_Org.append(valor)
+    Arranjo_Org.extend(Arranjo_maior)
+    
+    return Arranjo_Org
+
+(arranjo([1, 2, 3, 5, 8], 4))
+
+
+def arranjo_org(Arranjo: list[int], Arranjo2: list[int])-> list[int]:
+    resultado = []
+    for i in Arranjo:  
+        print(arranjo(Arranjo2, i))
+        
+        
+
+    return resultado
+
+
+print(arranjo_org([2, 3,], [1, 4, 8]))

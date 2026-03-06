@@ -1,0 +1,18 @@
+
+
+def Encontra_Posição(Arranjo: list[int]) -> int:
+    if Arranjo == 0:
+        print("O arranjo inserido esta vazio")
+    
+    aux_posição = 0
+  
+    for i in Arranjo:
+        max = 0
+        if i > max:
+            max = i
+            aux_posição = aux_posição + 1
+        else:
+            aux_posição = aux_posição + 1  
+    print(f"O maior elemento é {max} e a sua posição é: {aux_posição}")
+
+Encontra_Posição([50, 20, 10, 20, 60])
